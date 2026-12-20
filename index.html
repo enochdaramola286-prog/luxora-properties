@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO SETTINGS -->
+<meta name="robots" content="index, follow">
+<meta name="author" content="Luxora Properties">
+<meta name="theme-color" content="#09271f">
+<link rel="icon" type="image/png" href="luxora-icon.png">
+
+<!-- SOCIAL MEDIA PREVIEW -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Luxora Properties | Where Luxury Finds a Home">
+<meta property="og:description" content="Discover exceptional luxury homes, apartments and premium properties with Luxora Properties.">
+
+    <title>Luxora Properties | Where Luxury Finds a Home</title>
+
+    <meta name="description" content="Discover exceptional luxury homes, apartments and premium properties with Luxora Properties.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+    <a href="#home" class="logo">
+        LUXORA<span>.</span>
+        <small>PROPERTIES</small>
+    </a>
+
+
+    <nav class="navbar" id="navbar">
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#apartments">Apartments</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#properties" class="header-btn">
+        Explore Homes
+    </a>
+
+</header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="eyebrow">EXCEPTIONAL REAL ESTATE</span>
+
+            <h1>
+                Discover a Life<br>
+                Beyond <span>Ordinary.</span>
+            </h1>
+
+            <p>
+                Explore exceptional homes and beautiful spaces
+                designed around the way you want to live.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#properties" class="primary-btn">
+                    Explore Properties
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover Luxora
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>01 — 04</span>
+            <span>WHERE LUXURY FINDS A HOME</span>
+            <span>LAGOS · NIGERIA</span>
+        </div>
+
+    </section>
+
+
+    <!-- PROPERTY SEARCH -->
+    <section class="search-section">
+
+        <div class="search-heading">
+            <span>FIND YOUR PLACE</span>
+            <h2>Find a Property</h2>
+        </div>
+
+        <form class="search-form" id="propertySearch">
+
+            <div class="search-field">
+                <label for="location">Location</label>
+                <select id="location">
+                    <option value="all">All Locations</option>
+                    <option value="lagos">Lagos</option>
+                    <option value="abuja">Abuja</option>
+                    <option value="lekki">Lekki</option>
+                </select>
+            </div>
+
+            <div class="search-field">
+                <label for="type">Property Type</label>
+                <select id="type">
+                    <option value="all">All Types</option>
+                    <option value="house">House</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="villa">Villa</option>
+                </select>
+            </div>
+
+            <div class="search-field">
+                <label for="purpose">Purpose</label>
+                <select id="purpose">
+                    <option value="all">Buy or Rent</option>
+                    <option value="sale">For Sale</option>
+                    <option value="rent">For Rent</option>
+                </select>
+            </div>
+
+            <button type="submit">Search Properties</button>
+
+        </form>
+    </section>
+
+
+    <!-- FEATURED PROPERTIES -->
+    <section class="properties section" id="properties">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">OUR SELECTION</span>
+                <h2>Featured <span>Properties</span></h2>
+            </div>
+
+            <p>
+                Discover carefully selected properties
+                that combine elegance and comfort.
+            </p>
+        </div>
+
+        <div class="property-grid">
+
+            <article class="property-card" data-location="lekki" data-type="villa" data-purpose="sale">
+                <div class="property-image">
+                    <img src="property-1.jpg" alt="Luxury modern villa">
+                    <span class="property-tag">For Sale</span>
+                </div>
+
+                <div class="property-info">
+                    <span>Lekki, Lagos</span>
+                    <h3>Contemporary Luxury Villa</h3>
+                    <p>4 Bedrooms · 4 Bathrooms</p>
+                    <div class="property-bottom">
+                        <strong>₦450 Million</strong>
+                        <a href="#contact">View Details ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-location="abuja" data-type="house" data-purpose="sale">
+                <div class="property-image">
+                    <img src="property-2.jpg" alt="Elegant modern residence">
+                    <span class="property-tag">For Sale</span>
+                </div>
+
+                <div class="property-info">
+                    <span>Abuja, Nigeria</span>
+                    <h3>Modern Executive Residence</h3>
+                    <p>5 Bedrooms · 5 Bathrooms</p>
+                    <div class="property-bottom">
+                        <strong>₦380 Million</strong>
+                        <a href="#contact">View Details ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-location="lagos" data-type="house" data-purpose="rent">
+                <div class="property-image">
+                    <img src="property-3.jpg" alt="Premium contemporary house">
+                    <span class="property-tag">For Rent</span>
+                </div>
+
+                <div class="property-info">
+                    <span>Victoria Island, Lagos</span>
+                    <h3>Premium City Residence</h3>
+                    <p>3 Bedrooms · 3 Bathrooms</p>
+                    <div class="property-bottom">
+                        <strong>₦18 Million / Year</strong>
+                        <a href="#contact">View Details ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-location="lekki" data-type="villa" data-purpose="sale">
+                <div class="property-image">
+                    <img src="property-4.jpg" alt="Exclusive luxury property">
+                    <span class="property-tag">For Sale</span>
+                </div>
+
+                <div class="property-info">
+                    <span>Lekki Phase 1, Lagos</span>
+                    <h3>Exclusive Garden Villa</h3>
+                    <p>4 Bedrooms · 5 Bathrooms</p>
+                    <div class="property-bottom">
+                        <strong>₦520 Million</strong>
+                        <a href="#contact">View Details ↗</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="search-message" id="searchMessage" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- APARTMENTS -->
+    <section class="apartments section" id="apartments">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">REFINED CITY LIVING</span>
+                <h2>Luxury <span>Apartments</span></h2>
+            </div>
+        </div>
+
+        <div class="apartment-grid">
+
+            <div class="apartment-card">
+                <img src="apartment-1 (1).webp" alt="Luxury apartment building">
+                <div class="apartment-overlay">
+                    <span>01 / PREMIUM LIVING</span>
+                    <h3>Contemporary Residences</h3>
+                </div>
+            </div>
+
+            <div class="apartment-card">
+                <img src="apartment-2.webp" alt="Modern residential apartment">
+                <div class="apartment-overlay">
+                    <span>02 / MODERN COMFORT</span>
+                    <h3>Urban Apartments</h3>
+                </div>
+            </div>
+
+            <div class="apartment-card">
+                <img src="apartment-3.webp" alt="Elegant apartment residence">
+                <div class="apartment-overlay">
+                    <span>03 / EXCLUSIVE SPACES</span>
+                    <h3>Private Living</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <div class="about-image">
+            <img src="about.webp" alt="Luxora Properties real estate professionals">
+        </div>
+
+        <div class="about-content">
+            <span class="eyebrow">OUR STORY</span>
+
+            <h2>More Than a House. <span>A Way of Living.</span></h2>
+
+            <p>
+                At Luxora Properties, we believe finding a home
+                should be an exceptional experience.
+
+                We bring together beautiful properties,
+                thoughtful service and a commitment to helping
+                people discover spaces they can truly call home.
+            </p>
+
+            <a href="#contact" class="primary-btn">Discover Our Story</a>
+        </div>
+
+    </section>
+
+
+    <!-- INTERIORS -->
+    <section class="interiors section">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">INSIDE THE EXPERIENCE</span>
+                <h2>Designed for <span>Living</span></h2>
+            </div>
+        </div>
+
+        <div class="interior-grid">
+            <img src="interior-1 (1).webp" alt="Luxury living room">
+            <img src="interior-2.webp" alt="Elegant bedroom">
+            <img src="interior-3 (2).webp" alt="Modern luxury kitchen">
+        </div>
+
+    </section>
+
+
+    <!-- LOCATIONS -->
+    <section class="locations section">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">EXCLUSIVE DESTINATIONS</span>
+                <h2>Explore Prime <span>Locations</span></h2>
+            </div>
+        </div>
+
+        <div class="location-grid">
+
+            <div class="location-card">
+                <img src="location-1.jpg" alt="Luxury residential estate">
+                <div class="location-overlay">
+                    <h3>Premium Estates</h3>
+                    <p>Discover exceptional communities.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+        <span class="eyebrow">LET'S FIND YOUR PLACE</span>
+
+        <h2>Your Next Chapter <span>Starts Here.</span></h2>
+
+        <p>
+            Tell us what you are looking for.
+            Let's help you discover your ideal property.
+        </p>
+
+        <a href="mailto:hello@luxoraproperties.com" class="primary-btn">
+            Get in Touch
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <a href="#" class="logo">
+                LUXORA<span>.</span>
+                <small>PROPERTIES</small>
+            </a>
+
+            <p>Where Luxury Finds a Home.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#properties">Properties</a>
+            <a href="#apartments">Apartments</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Luxora Properties. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
